@@ -1,0 +1,68 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: a pairy, a, LIC=47GU5-G6XST-01HP1-CBHDD-RT75J-DM36W
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.24.1
+Toolchain Path:  C:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      UL2CM3.DLL V1.160.3.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+e:\2025ÏîÄ¿\HSJ\Project\PA3_Master.uvprojx
+Project File Date:  12/25/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'C:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'PA3-Master'
+compiling bsp_usartx_fifo.c...
+..\Code\BOARD_DRIVE\Src\bsp_usartx_fifo.c(298): warning:  #177-D: function "RS485_InitTXEN"  was declared but never referenced
+  static void RS485_InitTXEN(void)
+..\Code\BOARD_DRIVE\Src\bsp_usartx_fifo.c: 1 warning, 0 errors
+compiling Thread.c...
+..\Code\USER_DRIVE\Inc\StdIO_Dr.h(24): warning:  #1295-D: Deprecated declaration PA3_STDIO_init - give arg types
+  void PA3_STDIO_init();
+..\Code\USER_APP\Inc\PA3_Global.h(14): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Code\USER_APP\Inc\UserFunction.h(85): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Code\USER_APP\Src\Thread.c(129): warning:  #177-D: variable "NotifyValue"  was declared but never referenced
+  	uint32_t NotifyValue;
+..\Code\USER_APP\Src\Thread.c(130): warning:  #177-D: variable "err"  was declared but never referenced
+  	BaseType_t err;
+..\Code\USER_APP\Src\Thread.c(290): warning:  #1295-D: Deprecated declaration PA3_Post_Process - give arg types
+  void PA3_Post_Process();
+..\Code\USER_APP\Src\Thread.c: 6 warnings, 0 errors
+linking...
+Program Size: Code=21088 RO-data=1360 RW-data=744 ZI-data=27856  
+FromELF: creating hex file...
+".\Objects\PA3_Master.axf" - 0 Error(s), 7 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F1xx_DFP.2.2.0.pack
+                Keil.STM32F1xx_DFP.2.2.0
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_PA3-Master
+  C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
